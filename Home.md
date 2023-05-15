@@ -5,6 +5,8 @@ Welcome to the EverythingCraft wiki!
 
 ## What This Mod Adds
 
+* [Blocks and Items](https://github.com/joshuaw001/EverythingCraft/wiki/Blocks-And-Items-1.1)
 ## Mod Guides
 
 # Screenshots
+![The Voidrealm Portal (in the voidrealm)](https://github.com/joshuaw001/EverythingCraft/assets/47309531/8620cefa-58dc-43f7-b843-cf4bb7b28747)

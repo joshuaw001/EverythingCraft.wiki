@@ -5,7 +5,7 @@ Welcome to the EverythingCraft wiki!
 
 ## What This Mod Adds
 
-* [Blocks and Items](https://github.com/joshuaw001/EverythingCraft/wiki/Blocks-And-Items-1.1)
+* [Blocks and Items](https://github.com/joshuaw001/EverythingCraft/wiki/Blocks-And-Items-1.0)
 ## Mod Guides
 * [Crafting Creative Mode Tools](https://github.com/joshuaw001/EverythingCraft/wiki/Crafting-Creative-Mode-Tools)
 * [The Voidrealm Guide](https://github.com/joshuaw001/EverythingCraft/wiki/Voidrealm-Guide)
